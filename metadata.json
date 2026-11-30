@@ -1,0 +1,6 @@
+{
+  "name": "CineMaa",
+  "description": "Don't just watch. Discover what comes next. An intelligent movie discovery and recommendation platform powered by Cinematic Intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
